@@ -17,7 +17,7 @@
 ## -*- texinfo -*-
 ## @deftypefn{function file}{}@var{MeshNew} = MeshUpgrade(@var{MeshLin},@var{type})
 ##
-##   convert a mesh @var{MeshLin} of order 1 to a mesh @var{MeshNew} of order 2 or 3 or Hermite
+##   convert a mesh @var{MeshLin} of order 1 to a mesh @var{MeshNew} of order 2, 3 or Hermite
 ##
 ##parameters: 
 ##@itemize
@@ -26,7 +26,7 @@
 ##@* the default is 'quadratic'
 ##@end itemize
 ##
-##return value: @var{MeshNew} the output mesh of order 2 or 3 or Hermite
+##return value: @var{MeshNew} the output mesh of order 2, 3 or Hermite
 ##
 ## @c Will be cut out in ??? info file and replaced with the same
 ## @c references explicitly there, since references to core Octave
@@ -40,8 +40,8 @@
 ## Created: 2026-09-03
 
 function MeshNew = MeshUpgrade(Mesh,type)
-  %% MeshNew = MeshUpgrade(Mesh,type)
-  %% convert a mesh of order 1 to a mesh of order 2 or 3
+%% MeshNew = MeshUpgrade(Mesh,type)
+%% convert a mesh of order 1 to a mesh of order 2 or 3, or Hermite
 
 if nargin > 2
   print_usage();

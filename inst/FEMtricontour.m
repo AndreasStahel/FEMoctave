@@ -58,7 +58,7 @@ function FEMtricontour (mesh,u,v)
     endif
 
   if DrawContour
-    switch mesh.type;
+    switch tolower(mesh.type);
       case 'linear'  % linear elements
 	triN = tri;
       case 'quadratic'  % quadratic elements
